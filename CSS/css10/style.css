@@ -1,0 +1,100 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:6px;;
+}
+audio{
+    width: 200px;
+    height: 30px;
+
+    color: grey;
+}
+.container1{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation:b 2.5s infinite;
+    animation-delay: 1s;
+}
+
+.container2{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation:B 3s infinite;
+    animation-delay: 2.1s;
+}
+.container3{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation: b 2.5s infinite;
+    animation-delay: 1.2s;
+}
+.container4{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation: B 3s infinite;
+    animation-delay: 2.1s;
+}
+.container5{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation: b 2.5s infinite;
+    animation-delay:   1.3s;
+}
+.container6{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation: B 3s infinite;
+    animation-delay: 2.3s;
+}
+.container7{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation: b 2.5s infinite;
+    animation-delay: 1.4s;
+}
+.container8{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation: b 3s infinite;
+    animation-delay: 2.1s;
+}
+.container9{
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    animation: B 2.5s infinite;
+    animation-delay: 1.5s;
+}
+
+@keyframes b{
+   0%{
+    transform: scaleY(0);
+
+   }
+   25%{
+    transform: scaleY(15);
+   }
+}
+@keyframes B{
+   0%{
+    transform: scaleY(0);
+
+   }
+   25%{
+    transform: scaleY(11);
+   }
+}

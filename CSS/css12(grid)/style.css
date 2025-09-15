@@ -1,0 +1,44 @@
+.container{
+    border: 3px solid red;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,200px);
+    gap:10px;
+}
+.child-1{
+    background-color: rgb(19, 109, 18);
+    grid-column: 2/4;
+}
+.child-2{
+    background-color: rgb(19, 232, 33);
+    grid-column: 1/2;
+    grid-row: 1/4;
+}
+.child-3{
+    background-color: rgb(206, 24, 24);
+}
+.child-4{
+    background-color: rgb(200, 118, 19);
+}
+.child-5{
+    background-color: rgb(215, 20, 20);
+}
+.child-6{
+    background-color: rgb(65, 204, 19);
+    grid-column: 4/5;
+    grid-row: 2/4;
+}
+.child-7{
+    background-color: rgb(214, 20, 20);
+}
+.child-8{
+    background-color: rgb(216, 134, 12);
+}
+
+.child{
+    text-align: center;
+    padding:50px;
+    color: aliceblue;
+    font-size: 20px;
+}
+

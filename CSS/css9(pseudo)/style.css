@@ -1,0 +1,214 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.container{
+    border: 3px solid black;
+    width: 600px;
+    display: flex;
+    flex-wrap: wrap;  
+}
+.child{
+    width: 600px;
+    height: 70px;
+    display: flex;
+    flex-wrap: wrap;  
+}
+.child1{
+    border:1px solid rgb(0, 0, 0);
+    width: 73.4px;
+    height: 98%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.child11:nth-child(even){
+    background-color: rgba(0, 0, 0, 0.434);
+}
+.child22:nth-child(odd){
+    background-color: rgba(0, 0, 0, 0.434);
+}
+.child33:nth-child(even){
+   background-color: rgba(0, 0, 0, 0.434);
+}
+.child44:nth-child(odd){
+    background-color: rgba(0, 0, 0, 0.434);
+
+}
+.child55:nth-child(even){
+    background-color: rgba(0, 0, 0, 0.434);
+
+}
+.child66:nth-child(odd){
+    background-color: rgba(0, 0, 0, 0.434);
+}
+.child77:nth-child(even){
+    background-color: rgba(0, 0, 0, 0.434);
+}
+.child88:nth-child(odd){
+    background-color: rgba(0, 0, 0, 0.434);
+}
+
+img{
+    width:60%;
+    height: 60%; 
+    padding: 15px;
+} 
+/*
+.child1:hover:nth-child(odd){
+    background-color: rgba(63, 62, 62, 0.914);
+    border-radius: 5px;
+    transition-duration: 1s;   
+}
+.child1:hover:nth-child(even){
+    background-color:white;
+} */
+.child1:hover img{
+    width:65%;
+    height: 65%;
+    padding: 10px; 
+}
+.child11:hover:nth-child(even){
+    background-color: white;
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child22:hover:nth-child(odd){
+    background-color: rgba(249, 247, 247, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child33:hover:nth-child(even){
+   background-color: rgba(249, 247, 247, 0.434);
+   border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child44:hover:nth-child(odd){
+    background-color: rgba(249, 247, 247, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+
+}
+.child55:hover:nth-child(even){
+    background-color: rgba(249, 247, 247, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+
+}
+.child66:hover:nth-child(odd){
+    background-color: rgba(249, 247, 247, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child77:hover:nth-child(even){
+    background-color: rgba(249, 247, 247, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child88:hover:nth-child(odd){
+    background-color: rgba(249, 247, 247, 0.985);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+
+
+.child11:hover:nth-child(odd){
+    background-color: rgba(0, 0, 0, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child22:hover:nth-child(even){
+    background-color: rgba(0, 0, 0, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child33:hover:nth-child(odd){
+   background-color: rgba(0, 0, 0, 0.434);
+   border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child44:hover:nth-child(even){
+    background-color: rgba(0, 0, 0, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+
+}
+.child55:hover:nth-child(odd){
+    background-color: rgba(0, 0, 0, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+
+}
+.child66:hover:nth-child(even){
+    background-color: rgba(0, 0, 0, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child77:hover:nth-child(odd){
+    background-color: rgba(0, 0, 0, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+.child88:hover:nth-child(even){
+    background-color: rgba(0, 0, 0, 0.434);
+    border-radius: 5px;
+    transition-duration: 1s; 
+}
+h3{
+    opacity: 0;
+    text-align: center;
+    font-size: 0px;
+}
+.child8-6:hover h3{
+    opacity: 1;
+    font-size: 20px;
+    text-align: center;
+}
+.child8-3:hover h3{
+    opacity: 1;
+    font-size: 20px;
+    text-align: center;
+
+}
+.child1-6:hover h3{
+    opacity: 1;
+    font-size: 20px;
+    text-align: center;
+}
+.child1-3:hover h3{
+    opacity: 1;
+    font-size: 20px;
+    text-align: center;
+}
+.child8-4:hover h3{
+    opacity: 1;
+    font-size: 20px;
+    text-align: center;
+}
+.child1-4:hover h3{
+    opacity: 1;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.child8-6:hover img{
+ display: none;
+}
+.child8-3:hover img{
+  display: none;  
+
+}
+.child1-6:hover img{
+   display: none; 
+}
+.child1-3:hover img{
+  display: none;  
+}
+.child1-4:hover img{
+   display: none; 
+}
+.child8-4:hover img{
+  display: none;  
+}

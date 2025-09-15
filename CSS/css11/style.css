@@ -1,0 +1,36 @@
+*{
+    margin:0;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.header{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap:50px;
+   font-size: 20px;
+}
+.input{
+    display: none;
+}
+label{
+    font-size: 30px;
+    margin-left: 10px;
+}
+
+@media screen and(width<=600px){
+    #icon{
+        display:none;
+    }
+    .header{
+        display: none;
+    }
+    #name:checked~.header{
+        display: block;
+    }
+}

@@ -1,0 +1,51 @@
+.box{
+    border: 3px solid rgb(245, 175, 175); 
+    margin: 10px; 
+    padding: 200px; 
+   
+
+}
+
+.child-1{
+    display: inline-block;
+   /* border: 2px solid black; */
+    width: 200px;
+    margin: 10px;   
+}
+.child-2{
+    display: inline-block;
+   /* border: 2px solid black; */
+    width: 200px;
+    margin: 10px;
+}
+.child-3 {
+    display: inline-block;
+   /* border: 2px solid black; */
+    width: 200px;
+    margin: 10px;  
+    
+} 
+.child-4 {
+    display: inline-block;
+   /* border: 2px solid black; */
+    width: 200px;
+    margin: 10px; 
+} 
+
+img{
+   
+    height: 200px;
+    width: 200px;
+    border: 3px solid rgb(240, 183, 183);
+}
+h3{
+   
+    color: rgb(57, 34, 34);
+    position: absolute;
+    top:205px;
+    background-color: rgb(66, 59, 59);
+    color: white;
+}
+p{
+    color: rgb(226, 148, 148);
+}

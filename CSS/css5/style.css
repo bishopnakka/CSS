@@ -1,0 +1,63 @@
+.container{
+    border: 3px solid black;
+    height: 600px;
+    width: 400px;
+    border-radius: 20px;
+    margin-left: 500px;
+    margin-top: 50px;
+    position: relative;
+    overflow: scroll;
+    scrollbar-width: none;
+    background-color: rgba(185, 185, 185, 0.451);
+}
+.header{
+    background-color: rgb(201, 248, 201);
+    height: 30px;
+    width: 380px;
+
+    position: fixed;
+    top: 53px;
+    border-radius:20px 20px 0px 0px;
+    font-size: 25px;
+    padding: 10px;
+}
+.footer{
+    background-color:rgb(190, 185, 185);
+    height:30px;
+    width: 380px;
+    position: fixed;
+    bottom: 78px;
+    border-radius:0px 0px 20px 20px;
+    font-size: 30px;  
+    padding: 10px;  
+}
+.footer input{
+    background-color: rgb(190, 185, 185);
+    height: 20px;
+    color: rgb(13, 13, 14);
+    font-size: 15px;
+}
+.h3{
+    /*margin-left: 200px;
+    margin-top: 50px;*/
+    margin: 50px 0px 0px 200px;
+}
+h3{
+    background-color: rgb(234, 230, 230);
+    padding: 10px;    
+}
+.h33{
+    margin-right: 200px;
+    margin-bottom: 50px;
+}
+h2{
+    margin: 50px 150px 0px 150px;
+    background-color: rgb(75, 74, 74);
+    position: sticky;
+    top: 50px;
+    padding: 5px;
+    color: rgb(226, 229, 231);
+    font-size: 20px;
+    text-align: center;
+}
+

@@ -1,0 +1,12 @@
+.container~h3{
+    border:5px solid black;
+    margin: 50px;
+    padding-left: 10px;
+    color: red;
+    
+}
+#bishop{
+   border: 3px solid red;
+   height: 200px;
+   width: 300px; 
+}
